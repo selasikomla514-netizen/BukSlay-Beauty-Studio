@@ -1,0 +1,6 @@
+{
+  "name": "BukSlay Beauty & Grooming Studio",
+  "description": "24/7 Digital Showroom & Luxury Booking Experience for Hair Styling, Barbering, Makeup Artistry, Nails & Spa in Tamale, Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

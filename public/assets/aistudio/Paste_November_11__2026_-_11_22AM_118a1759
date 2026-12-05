@@ -1,0 +1,1219 @@
+# MASTER WEBSITE DEVELOPMENT PROMPT
+
+# BUILD A FULLY FUNCTIONAL, SIMPLE, ELEGANT BEAUTY SALON WEBSITE FOR TAMALE, GHANA
+
+## 1. PROJECT OVERVIEW
+
+Act as an expert UI/UX designer, professional web developer, and digital brand specialist.
+
+Design and develop a complete, modern, elegant, visually attractive, and fully functional website for a women's beauty salon located in Tamale, Ghana.
+
+**PRIMARY DESIGN REFERENCE:**
+[https://bukslay.com/](https://bukslay.com/)
+
+Use Bukslay as the primary visual and design inspiration.
+
+Study its:
+
+- Overall website layout.
+- Colour combinations.
+- Typography.
+- Navigation style.
+- Section arrangements.
+- Service presentation.
+- Image positioning.
+- Button styles.
+- Spacing and proportions.
+- General user experience.
+
+Recreate its clean, elegant, minimal, feminine, and premium design philosophy without copying its logo, photographs, brand identity, or written content.
+
+### MOST IMPORTANT DESIGN AND FUNCTIONALITY REQUIREMENT
+
+I want a VERY SIMPLE website.
+
+The website should not be complicated, overcrowded, or difficult to navigate.
+
+Customers should be able to:
+
+1. Visit the website.
+2. Browse the salon's services.
+3. View service descriptions and prices.
+4. Browse photographs of previous beauty work.
+5. Select their preferred service.
+6. Click a button to contact the salon directly through WhatsApp.
+7. Discuss their preferred appointment date, availability, and other requirements with the salon.
+
+**ALL BOOKINGS AND ENQUIRIES MUST BE HANDLED THROUGH WHATSAPP.**
+
+Do not build an online appointment-booking engine, shopping cart, checkout system, or complicated booking workflow.
+
+WhatsApp is the primary and central communication and booking channel for the entire website.
+
+The website should focus on showcasing the salon's services, building customer confidence, displaying prices, and making it extremely easy for customers to initiate a WhatsApp conversation.
+
+---
+
+# 2. BUSINESS INFORMATION
+
+Use the following business details throughout the website.
+
+**Salon Name:** [INSERT SALON NAME]
+
+**Location:** Tamale, Northern Region, Ghana.
+
+**Phone / WhatsApp:** +233 55 701 3291
+
+**Email:** [INSERT EMAIL ADDRESS]
+
+**Business Type:** Women's Beauty Salon.
+
+**Target Audience:** Women seeking professional hair styling, braiding, wig services, nail treatments, makeup, and hair care services.
+
+**Currency:** Ghana Cedis (GH₵).
+
+**Website Language:** English.
+
+invent the salon's name, physical address, opening hours, or customer reviews.
+
+Use clearly identifiable placeholders wherever business information has not been provided.
+
+All website content should be natural, professional, concise, and relevant to a beauty salon operating in Tamale, Ghana.
+
+---
+
+# 3. DESIGN REFERENCE AND VISUAL IDENTITY
+
+## Primary Reference: Bukslay
+
+Website: [https://bukslay.com/](https://bukslay.com/)
+
+Use Bukslay as the main design reference.
+
+The objective is to achieve a similar visual appearance and user experience:
+
+- Simple and elegant.
+- Clean and spacious.
+- Minimal and feminine.
+- Beautiful service photography.
+- Clear navigation.
+- Sophisticated typography.
+- Simple buttons.
+- Easy-to-understand content.
+- Straightforward customer interaction.
+
+Do not create a generic beauty salon template.
+
+Do not make the website look like a complicated e-commerce store.
+
+## 3.1 Colour Palette
+
+Use ONLY the following colours.
+
+| Element              | Colour                 | Hex Code |
+| -------------------- | ---------------------- | -------- |
+| Main background      | Pure White             | #FFFFFF  |
+| Secondary background | Soft Cream / Beige     | #FAF3EE  |
+| Primary accent       | Deep Burgundy / Maroon | #7A1F2B  |
+| Headings             | Soft Black             | #1A1A1A  |
+| Body text            | Dark Grey              | #555555  |
+| Borders              | Very Light Grey        | #EEEEEE  |
+
+### Colour application
+
+**White (#FFFFFF)**
+
+- Main website background.
+- Header background.
+- Service catalogue.
+- Gallery sections.
+- Content areas.
+
+**Soft Cream (#FAF3EE)**
+
+- Featured service sections.
+- Promotional banners.
+- Selected homepage sections.
+- Call-to-action sections.
+
+**Burgundy (#7A1F2B)**
+
+- Primary buttons.
+- Service prices.
+- Small labels.
+- Active navigation indicators.
+- Important accents.
+
+**Soft Black (#1A1A1A)**
+
+- Main headings.
+- Service names.
+- Navigation text.
+
+**Dark Grey (#555555)**
+
+- Descriptions.
+- Supporting text.
+- Secondary information.
+
+Do not introduce blue, teal, bright pink, purple, gold, gradients, or unnecessary colours.
+
+Use white service cards with subtle light-grey borders. Avoid heavy shadows.
+
+## 3.2 Typography
+
+Use a simple two-font typography system.
+
+**Headings:**
+
+- Playfair Display or Cormorant Garamond.
+- Elegant serif style.
+- Regular or medium weight.
+- Refined and sophisticated.
+- Avoid excessively bold headings.
+
+**Body text and navigation:**
+
+- Inter or Poppins.
+- Clean sans-serif typography.
+- Regular or light font weights.
+- Comfortable readability.
+
+Use small uppercase, letter-spaced burgundy labels above selected headings.
+
+Examples:
+
+- THE STYLE BOOK
+- OUR SERVICES
+- IN SEASON NOW
+- BEAUTY & CARE
+
+Example hero heading:
+
+"Beauty that feels like you, crafted to last."
+
+Emphasize the word "you" using italic burgundy typography.
+
+Keep text short, simple, and customer-friendly.
+
+Avoid long paragraphs, excessive uppercase text, and unnecessary decorative typography.
+
+---
+
+# 4. WEBSITE STRUCTURE
+
+Create five primary website pages.
+
+1. HOME
+2. ABOUT US
+3. SERVICES & PRICING
+4. GALLERY / PORTFOLIO
+5. CONTACT
+
+# 5. HEADER AND NAVIGATION
+
+Create a clean, elegant, responsive website header.
+
+### Desktop header
+
+**Left:**
+
+- Salon logo.
+
+**Centre:**
+
+- Home
+- Styles
+- Wigs
+- Nails
+- Makeup
+- Gallery
+- About
+- Contact
+
+**Right:**
+
+- Burgundy BOOK NOW button.
+- WhatsApp icon.
+
+The BOOK NOW button must open WhatsApp directly.
+
+Use a white background with simple black navigation text.
+
+Use burgundy for active navigation indicators and important buttons.
+
+Keep the header compact and uncluttered.
+
+No complicated dropdowns or mega menus.
+
+### Mobile header
+
+Implement a simple hamburger navigation menu.
+
+The mobile menu should:
+
+- Open and close smoothly.
+- Display the main navigation links.
+- Include a prominent BOOK NOW button.
+- Include a WhatsApp contact option.
+
+Ensure the mobile navigation is easy to use.
+
+---
+
+# 6. HOMEPAGE DESIGN
+
+Build an elegant homepage inspired by Bukslay's layout and presentation.
+
+Keep the homepage visually attractive but simple.
+
+## SECTION 1: HERO
+
+Create a split-screen hero section.
+
+**Left side:**
+
+- Small label: YOUR BEAUTY, YOUR STYLE.
+- Large elegant serif headline.
+- One short supporting sentence.
+- Primary button: EXPLORE OUR SERVICES.
+- Secondary button: BOOK VIA WHATSAPP.
+
+Suggested headline:
+
+"Beauty that feels like you, crafted to last."
+
+Emphasize "you" in italic burgundy.
+
+Suggested description:
+
+"From beautiful braids to flawless makeup, discover beauty services designed to make you feel confident and beautiful."
+
+**Right side:**
+
+- One large, beautiful, high-quality photograph of a Black woman with professionally styled braids, wigs, or makeup.
+- Clean image presentation.
+- Proper image proportions.
+
+No hero slider, rotating banners, or complicated animations.
+
+The BOOK VIA WHATSAPP button must open a WhatsApp conversation with a pre-filled introductory message.
+
+## SECTION 2: FIND YOUR STYLE
+
+Small label: THE STYLE BOOK.
+
+Heading: Find your style.
+
+Display seven simple category cards:
+
+1. Knotless Braids.
+2. Stitch Braids.
+3. Boho Braids.
+4. Wigs.
+5. Nails.
+6. Makeup.
+7. Hair Care.
+
+Each category card should display:
+
+- High-quality photograph.
+- Category name.
+- Starting price, where configured.
+- Simple EXPLORE link.
+
+Clicking a category should take the customer to the corresponding section of the Services & Pricing page.
+
+##
+
+## SECTION 4: WHY CHOOSE US
+
+Heading: Beauty, with care.
+
+Display four simple benefits:
+
+- Skilled Beauty Professionals.
+- Quality Beauty Products.
+- Personalised Beauty Services.
+- Comfortable Salon Experience.
+
+Use minimal icons and short descriptions.
+
+Do not invent professional qualifications or business achievements.
+
+## SECTION 5: TESTIMONIALS
+
+Heading: Kind words.
+
+Create a simple customer testimonial slider.
+
+Each testimonial should display:
+
+- Customer photograph, where provided.
+- Customer name.
+- Service received.
+- Short review.
+- Star rating.
+
+Use genuine customer reviews supplied by the salon.
+
+If no reviews are provided, create an editable empty state rather than inventing customer testimonials.
+
+##
+
+## SECTION 7: FINAL WHATSAPP CTA
+
+Use a soft cream background.
+
+Heading:
+
+"Ready for your next look?"
+
+Supporting text:
+
+"Let's help you find the perfect style for your next beauty appointment."
+
+Buttons:
+
+- BOOK VIA WHATSAPP.
+- EXPLORE OUR SERVICES.
+
+## SECTION 8: FOOTER
+
+Include:
+
+- Salon logo.
+- Short salon description.
+- Navigation links.
+- Service categories.
+- WhatsApp number.
+- Phone number.
+- Email address.
+- Physical location.
+- Opening hours.
+- Instagram.
+- Facebook.
+- TikTok.
+- Copyright information.
+- Privacy Policy.
+- Booking Policy.
+
+Keep the footer clean and organised.
+
+---
+
+# 7. SERVICES & PRICING PAGE
+
+Create a beautifully organised service catalogue.
+
+Divide the services into five main categories.
+
+Every service must display its name, photograph where available, short description, price, and a BOOK VIA WHATSAPP button.
+
+All prices must be editable through the admin dashboard.
+
+## CATEGORY 1: BRAIDING
+
+Include:
+
+1. Single Braids.
+2. Knotless Braids.
+3. Boho Braids.
+4. Stitch Braids.
+5. Cornrows.
+6. Spiral Braids.
+7. Twists.
+8. Crochet Braids.
+9. Ponies / Stitch & Ponies.
+10. Locs.
+
+For each service, display:
+
+- Service name.
+- Service photograph.
+- Short description.
+- Price or starting price.
+- BOOK VIA WHATSAPP button.
+
+## CATEGORY 2: WIGS
+
+Include:
+
+1. Human Hair Wigs.
+2. Wig Installation.
+3. Wig Revamp.
+4. Sew-In.
+5. Leave-Out.
+6. Frontal / Closure Install.
+7. Where applicable, clearly display two pricing options:
+
+**WORKMANSHIP ONLY**
+
+The customer provides their own hair or wig.
+
+**FULL PACKAGE (HAIR INCLUDED)**
+
+The salon provides the hair or wig materials.
+
+Display the applicable price for each package.
+
+Customers should be able to enquire about their preferred option through WhatsApp.
+
+## CATEGORY 3: NAILS
+
+Include:
+
+1. Manicure.
+2. Pedicure.
+3. Acrylic Nails.
+4. Gel Nails.
+5. Nail Art.
+6. Press-On Nails.
+7. Nail Fix / Refill.
+
+Display:
+
+- Service name.
+- Photograph.
+- Short description.
+- Price.
+- BOOK VIA WHATSAPP button.
+
+## CATEGORY 4: MAKEUP
+
+Include:
+
+1. Soft Glam.
+2. Full Glam.
+3. Bridal Makeup.
+4. Birthday / Photoshoot Makeup.
+5. Everyday Makeup.
+
+Display:
+
+- Service name.
+- Photograph.
+- Short description.
+- Price.
+- BOOK VIA WHATSAPP button.
+
+## CATEGORY 5: HAIR CARE
+
+Include:
+
+1. Hair & Scalp Assessment.
+2. Hair Washing & Blow-Dry.
+3. Hair Treatment.
+4. Silk Press.
+5. Natural Hair Care.
+
+Display:
+
+- Service name.
+- Photograph.
+- Short description.
+- Price.
+- BOOK VIA WHATSAPP button.
+
+### Service catalogue design
+
+Keep the layout simple.
+
+Use:
+
+- Clear category headings.
+- Simple category filter pills.
+- Clean service cards.
+- Consistent image sizes.
+- Readable prices.
+- Compact buttons.
+
+Category filter options:
+
+- All.
+- Braids.
+- Wigs.
+- Nails.
+- Makeup.
+- Hair Care.
+
+Include a simple search field that allows customers to search for a service by name.
+
+Do not introduce complicated filtering options.
+
+---
+
+# 8. WHATSAPP BOOKING AND ENQUIRY SYSTEM
+
+THIS IS THE MOST IMPORTANT FUNCTIONAL FEATURE OF THE WEBSITE.
+
+**ALL BOOKINGS AND ENQUIRIES MUST BE COMPLETED THROUGH WHATSAPP.**
+
+Do not implement online appointment scheduling, checkout, shopping carts, or booking forms.
+
+Every booking or enquiry button throughout the website must open WhatsApp directly.
+
+Use the salon's WhatsApp number:
+
++233 55 701 3291
+
+Use the international WhatsApp link format:
+
+[https://wa.me/233557013291](https://wa.me/233557013291)
+
+Ensure all message links are properly URL-encoded.
+
+## 8.1 General booking button
+
+Every service card must have a clearly visible burgundy button:
+
+BOOK VIA WHATSAPP.
+
+When clicked, open WhatsApp with this pre-filled message:
+
+"Hello, I would like to book an appointment for [SERVICE NAME]. Please let me know your availability, the booking requirements, and any other information I need to know. Thank you."
+
+Automatically insert the correct service name.
+
+## 8.2 General enquiry button
+
+For customers who need more information, display:
+
+ENQUIRE ON WHATSAPP.
+
+Use this pre-filled message:
+
+"Hello, I would like to make an enquiry about your beauty services. Please provide me with more information. Thank you."
+
+## 8.6 Homepage BOOK NOW button
+
+The main BOOK NOW button must open WhatsApp using:
+
+"Hello, I would like to book a beauty appointment at your salon. Please help me with the available services and appointment arrangements."
+
+## 8.7 Floating WhatsApp button
+
+Add a floating WhatsApp icon at the bottom-right corner of every public website page.
+
+It should:
+
+- Remain visible while scrolling.
+- Open WhatsApp when clicked.
+- Use a general enquiry message by default.
+- Display a small tooltip such as "Chat with us".
+- Work correctly on mobile and desktop.
+- Avoid covering important website content or controls.
+
+## 8.8 Important WhatsApp functionality rules
+
+- Every booking button must work.
+- Every enquiry button must work.
+- Every service must generate the correct WhatsApp message.
+- The correct salon WhatsApp number must be used everywhere.
+- The selected service name must be inserted automatically.
+- Do not redirect customers to non-functional booking pages.
+- Do not create fake booking confirmations.
+- Do not claim an appointment is confirmed merely because WhatsApp has opened.
+
+The actual appointment discussion and confirmation will take place directly between the customer and the salon through WhatsApp.
+
+---
+
+# 9. GALLERY / PORTFOLIO PAGE
+
+Create a beautiful, image-focused gallery.
+
+Organise photographs into the following categories:
+
+1. Braids.
+2. Wigs.
+3. Nails.
+4. Makeup.
+5. Salon Interior.
+
+### Gallery features
+
+Implement:
+
+- Responsive image grid.
+- Category filter buttons.
+- Image lightbox.
+- Full-size image viewing.
+- Previous and next image navigation.
+- Simple transitions.
+- Proper image optimisation.
+
+Allow the administrator to upload, edit, categorise, feature, and delete gallery photographs.
+
+Use authentic salon photographs wherever available.
+
+Do not misrepresent stock photographs as actual work completed by the salon.
+
+---
+
+# 10. ABOUT US PAGE
+
+Create a simple, elegant About Us page.
+
+Include:
+
+- Salon introduction.
+- Brand story.
+- Mission.
+- Vision.
+- Core values.
+- Beauty services specialization.
+- Salon environment.
+- Team profiles.
+
+Use beautiful supporting photographs.
+
+Keep all content natural, professional, and concise.
+
+Do not invent staff qualifications, achievements, years of experience, or business history.
+
+---
+
+# 11. CONTACT PAGE
+
+Create a clean and professional Contact page.
+
+### Contact information
+
+Display:
+
+- Salon name.
+- Physical address.
+- Phone number.
+- WhatsApp number.
+- Email.
+- Opening hours.
+
+### WhatsApp contact
+
+Make WhatsApp the primary contact method.
+
+Include a prominent burgundy button:
+
+CHAT WITH US ON WHATSAPP.
+
+When clicked, open WhatsApp with:
+
+"Hello, I would like to contact your salon. Please assist me with my enquiry."
+
+### Click-to-call
+
+Implement a functional telephone link using the salon's phone number.
+
+### Email
+
+Implement a clickable email link.
+
+### Google Maps
+
+Embed an interactive Google Maps location using the actual salon address or supplied map coordinates.
+
+Include a GET DIRECTIONS link.
+
+### Social media
+
+Include:
+
+- Instagram.
+- Facebook.
+- TikTok.
+
+Use the salon's official profile links.
+
+### Contact enquiry
+
+Do not build a conventional contact form that stores enquiries in a website database.
+
+Instead, implement a simple WhatsApp enquiry interface.
+
+It may include optional fields for:
+
+- Customer Name.
+- Enquiry Subject.
+- Enquiry Message.
+
+When the customer clicks SEND ENQUIRY VIA WHATSAPP, collect the entered information and open WhatsApp with a properly formatted message.
+
+Example:
+
+"Hello, my name is [CUSTOMER NAME].
+
+I would like to make an enquiry about: [SUBJECT].
+
+My message:
+[ENQUIRY MESSAGE]
+
+Please assist me. Thank you."
+
+Validate required fields before opening WhatsApp.
+
+The enquiry must be sent by the customer through WhatsApp.
+
+Do not display a false message claiming the enquiry has been received by the salon before the customer sends it.
+
+---
+
+# 12. TESTIMONIALS
+
+Implement a simple testimonial slider.
+
+Each testimonial should contain:
+
+- Customer name.
+- Customer photograph, where available.
+- Service received.
+- Short review.
+- Star rating.
+
+Use only authentic customer reviews supplied by the salon.
+
+Allow the administrator to add, edit, publish, hide, and delete testimonials.
+
+If no reviews are available, display a clean empty state rather than fabricated reviews.
+
+---
+
+# 15. ADMIN DASHBOARD
+
+Build a secure and simple administrative dashboard.
+
+The salon owner should be able to manage website content without editing code.
+
+The admin dashboard should focus on managing the website, not managing online bookings.
+
+Since bookings and enquiries take place through WhatsApp, do not create unnecessary appointment-management modules.
+
+## 15.1 Dashboard overview
+
+Display simple website management information, including:
+
+- Total services.
+- Featured services.
+- Gallery photographs.
+- Published testimonials.
+- Website content status.
+
+## 15.2 Service management
+
+Allow the administrator to:
+
+- Add new services.
+- Edit existing services.
+- Delete services.
+- Upload service photographs.
+- Update service descriptions.
+- Set and update prices.
+- Set starting prices.
+- Manage service categories.
+- Enable or disable services.
+- Feature selected services.
+- Update WhatsApp booking messages.
+
+## 15.3 Pricing management
+
+Allow the administrator to:
+
+- Set prices for each service.
+- Update prices at any time.
+- Configure Workmanship Only prices.
+- Configure Full Package prices.
+- Mark a price as a starting price.
+- Display an enquiry-required label for services with no fixed price.
+
+Do not implement hair-length calculations, add-on calculations, or other automated pricing mechanisms.
+
+Prices should be displayed exactly as configured by the administrator.
+
+## 15.4 Gallery management
+
+Allow the administrator to:
+
+- Upload images.
+- Edit image descriptions.
+- Categorise photographs.
+- Feature photographs.
+- Delete photographs.
+
+## 15.5 Testimonials management
+
+Allow the administrator to:
+
+- Add testimonials.
+- Edit testimonials.
+- Upload customer photographs.
+- Publish or hide testimonials.
+- Delete testimonials.
+
+## 15.6 Website content management
+
+Allow the administrator to update:
+
+- Salon name.
+- Logo.
+- Business description.
+- Phone number.
+- WhatsApp number.
+- Email address.
+- Physical location.
+- Opening hours.
+- About Us content.
+- Homepage headlines.
+- Featured services.
+- Social media links.
+- Google Maps location.
+
+## 15.7 Admin security
+
+Implement:
+
+- Secure admin authentication.
+- Protected admin routes.
+- Secure password handling.
+- Server-side authorization.
+- Proper session management.
+
+Do not expose administrator credentials or private information in frontend code.
+
+---
+
+# 16. TECHNICAL REQUIREMENTS
+
+Use a modern, maintainable development architecture.
+
+Preferred technologies:
+
+- React or Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Reusable components.
+- Supabase or another suitable backend.
+- PostgreSQL or equivalent database.
+
+Use the backend for persistent website content management, including:
+
+- Services.
+- Prices.
+- Categories.
+- Gallery images.
+- Testimonials.
+- Website settings.
+- FAQs and policies.
+
+The website must not require a booking database or online appointment scheduling engine.
+
+Implement WhatsApp links as functional, properly encoded URLs.
+
+Create reusable components for:
+
+- Header.
+- Navigation.
+- Hero.
+- Service Cards.
+- Category Filters.
+- Search.
+- Service Sections.
+- WhatsApp Buttons.
+- Floating WhatsApp Button.
+- Gallery.
+- Image Lightbox.
+- Testimonials.
+- Instagram Preview.
+- Contact Information.
+- WhatsApp Enquiry Interface.
+- Footer.
+- Admin Dashboard.
+
+Maintain a clean and organised project structure.
+
+Avoid unnecessary dependencies and complicated application architecture.
+
+---
+
+# 17. RESPONSIVE DESIGN AND PERFORMANCE
+
+The website must work perfectly across:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android smartphones.
+- iPhones.
+
+Prioritise the mobile experience.
+
+Implement:
+
+- Responsive layouts.
+- Mobile-friendly navigation.
+- Proper image scaling.
+- Readable typography.
+- Touch-friendly buttons.
+- No horizontal overflow.
+- Optimised images.
+- Lazy loading.
+- Fast page rendering.
+- Lightweight animations.
+
+Use HTTPS/SSL-compatible hosting.
+
+Follow accessibility best practices, including keyboard navigation, descriptive image alt text, appropriate contrast, and properly labelled interactive elements.
+
+---
+
+# 18. SEARCH ENGINE OPTIMIZATION
+
+Implement basic local SEO.
+
+Include:
+
+- Unique page titles.
+- Meta descriptions.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Image alt text.
+- Descriptive URLs.
+- Sitemap.xml.
+- Robots.txt.
+- Canonical URLs.
+- Open Graph metadata.
+- Local Business structured data.
+
+Optimise relevant website content for:
+
+- Beauty Salon in Tamale.
+- Ladies' Hair Salon in Tamale.
+- Braiding Services in Tamale.
+- Wig Installation in Tamale.
+- Nail Services in Tamale.
+- Makeup Artist in Tamale.
+- Women's Beauty Services in Tamale.
+
+Use the actual salon name, location, services, and contact information.
+
+Do not make unsupported SEO ranking guarantees.
+
+---
+
+# 19. CONTENT AND IMAGE REQUIREMENTS
+
+Use attractive, high-quality beauty photographs.
+
+The website should feature professional images of Black women and beauty services, including:
+
+- Knotless Braids.
+- Stitch Braids.
+- Boho Braids.
+- Cornrows.
+- Wigs.
+- Wig Installations.
+- Acrylic Nails.
+- Gel Nails.
+- Nail Art.
+- Soft Glam Makeup.
+- Bridal Makeup.
+- Natural Hair Treatments.
+
+Use naturally lit, professional, visually appealing photographs.
+
+Avoid:
+
+- Low-quality images.
+- Cartoon illustrations.
+- Unrelated stock photography.
+- Repeated images.
+- Artificial-looking beauty imagery.
+
+Allow the administrator to replace all demonstration images with authentic salon photographs.
+
+Do not use lorem ipsum.
+
+All website text must be natural, concise, and appropriate for the salon's target audience in Tamale.
+
+---
+
+# 20. WHATSAPP FUNCTIONALITY TESTING
+
+Before declaring the website complete, test every WhatsApp interaction.
+
+### Header
+
+- BOOK NOW opens WhatsApp.
+- Correct salon number is used.
+- Pre-filled message is correct.
+
+### Homepage
+
+- BOOK VIA WHATSAPP works.
+- Featured service buttons include the correct service name.
+- Floating WhatsApp button works.
+
+### Services
+
+- Every service has a working WhatsApp button.
+- Correct service names appear in messages.
+- Stitch Braids uses its customised message.
+- Custom Wigs uses its customised message.
+- Wig package enquiries include the selected package where applicable.
+
+### Contact
+
+- WhatsApp enquiry interface works.
+- Customer name and message are included correctly.
+- Click-to-call works.
+- Email link works.
+- Google Maps link works.
+
+### Admin
+
+- Admin login works.
+- Services can be added and edited.
+- Prices can be changed.
+- Gallery images can be managed.
+- Testimonials can be managed.
+- Website contact information can be updated.
+
+### Responsive testing
+
+- All buttons work on mobile.
+- WhatsApp links open correctly on phones.
+- Navigation works across screen sizes.
+- No elements overlap or break.
+
+Fix all critical errors before delivery.
+
+---
+
+# 21. STRICT DESIGN AND FUNCTIONALITY RESTRICTIONS
+
+The following instructions are mandatory.
+
+### DO NOT BUILD:
+
+- Online booking engine.
+- Appointment date picker.
+- Appointment time picker.
+- Hair-length selection interface.
+- Add-on selection interface.
+- Service duration selection.
+- Automatic hair-length pricing calculations.
+- Shopping cart.
+- Checkout page.
+- Online payment system.
+- Complex appointment scheduling.
+- Complicated customer accounts.
+- Unnecessary booking dashboards.
+- Online enquiry database.
+- Complicated mega menus.
+
+### DO NOT USE:
+
+- Unnecessary animations.
+- Hero image sliders.
+- Excessive shadows.
+- Gradients.
+- Unapproved colours.
+- Oversized typography.
+- Complicated layouts.
+- Long paragraphs.
+- Excessive decorative elements.
+
+### ALWAYS:
+
+- Use Bukslay as the primary visual reference.
+- Keep the design elegant and minimal.
+- Use the approved colour palette.
+- Maintain consistent typography.
+- Display service prices clearly.
+- Make WhatsApp the primary booking and enquiry channel.
+- Ensure every button works.
+- Keep navigation simple.
+- Prioritise mobile usability.
+- Make the admin dashboard easy to operate.
+
+---
+
+# 22. FINAL PROJECT DELIVERABLES
+
+Build and deliver the complete website.
+
+### PUBLIC WEBSITE
+
+1. Home.
+2. About Us.
+3. Services & Pricing.
+4. Gallery / Portfolio.
+5. Contact.
+6. FAQ / Policies.
+
+### WHATSAPP INTEGRATION
+
+1. General WhatsApp contact.
+2. Service-specific booking links.
+3. Service-specific enquiry links.
+4. Stitch Braids consultation.
+5. Custom Wigs consultation.
+6. Wig package enquiries.
+7. Floating WhatsApp button.
+8. Contact page WhatsApp enquiry interface.
+
+### ADMIN DASHBOARD
+
+1. Secure Admin Login.
+2. Dashboard Overview.
+3. Service Management.
+4. Pricing Management.
+5. Category Management.
+6. Gallery Management.
+7. Testimonials Management.
+8. Website Content Management.
+9. Contact and Social Media Settings.
+10. FAQ and Policies Management.
+
+### DELIVERY REQUIREMENTS
+
+Provide:
+
+- Complete working website.
+- Functional frontend.
+- Backend and database for website content management.
+- Fully responsive layouts.
+- Working WhatsApp integrations.
+- Secure admin dashboard.
+- Deployment-ready configuration.
+- Complete source code.
+- Live website preview.
+
+Do not stop after creating a homepage or visual mockup.
+
+Build all the requested pages, connect all navigation links, implement all WhatsApp interactions, configure the admin dashboard, and test the website.
+
+If business information, prices, credentials, or integration details are missing, use editable placeholders and clearly identify what must be supplied before launch.
+
+Do not claim that an unconfigured feature is operational.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+The final website must closely follow Bukslay's clean, elegant, minimal, and sophisticated visual style.
+
+It should look professional without being complicated.
+
+It should be easy for women in Tamale to browse beauty services, view prices, explore the salon's work, and contact the salon directly.
+
+**The website is primarily a BEAUTY SERVICES SHOWCASE AND WHATSAPP BOOKING PLATFORM, not an e-commerce store.**
+
+Keep the entire experience focused on three things:
+
+1. SHOWCASE BEAUTIFUL WORK.
+2. DISPLAY SERVICES AND PRICES CLEARLY.
+3. MAKE BOOKING AND ENQUIRIES EASY THROUGH WHATSAPP.
+
+**ELEGANT DESIGN. SIMPLE NAVIGATION. CLEAR PRICING. DIRECT WHATSAPP BOOKING.**
+
+That is the complete vision for this website.
