@@ -3,6 +3,7 @@ import { Search, MessageSquare } from 'lucide-react';
 import { motion } from 'motion/react';
 import {
   ServiceItem,
+  getImageDimensions,
   buildServiceBookingUrl,
   buildGeneralEnquiryUrl
 } from '../data/salonData';
@@ -160,6 +161,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
                       <img
                         src={service.image}
                         alt={service.name}
+                        width={getImageDimensions(service.image).width}
+                        height={getImageDimensions(service.image).height}
                         loading="lazy"
                         decoding="async"
                         onError={(e) => {

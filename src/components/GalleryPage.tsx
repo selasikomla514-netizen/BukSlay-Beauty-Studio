@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X, ChevronLeft, ChevronRight, MessageSquare, ZoomIn } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
-import { GalleryItem, buildServiceBookingUrl } from '../data/salonData';
+import { GalleryItem, getImageDimensions, buildServiceBookingUrl } from '../data/salonData';
 import { HeroReveal, EDITORIAL_EASE, IMAGE_EASE } from './MotionPrimitives';
 
 interface GalleryPageProps {
@@ -127,6 +127,10 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ galleryItems }) => {
                 <img
                   src={item.image}
                   alt={item.title}
+                  width={getImageDimensions(item.image).width}
+                  height={getImageDimensions(item.image).height}
+                  loading="lazy"
+                  decoding="async"
                   className={`editorial-img w-full h-full object-cover ${
                     item.category === 'nails' || item.category === 'salon' ? 'object-center' : 'object-top'
                   }`}
@@ -187,6 +191,10 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ galleryItems }) => {
                     key={activeItem.id}
                     src={activeItem.image}
                     alt={activeItem.title}
+                    width={getImageDimensions(activeItem.image).width}
+                    height={getImageDimensions(activeItem.image).height}
+                    loading="lazy"
+                    decoding="async"
                     initial={{ opacity: 0, scale: 1.02 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}

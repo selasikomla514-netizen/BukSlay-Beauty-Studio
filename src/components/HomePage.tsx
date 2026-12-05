@@ -15,6 +15,7 @@ import {
   ServiceItem,
   TestimonialItem,
   DEFAULT_IMAGES,
+  getImageDimensions,
   buildHomepageBookNowUrl,
   buildServiceBookingUrl
 } from '../data/salonData';
@@ -225,6 +226,11 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <img
                     src={DEFAULT_IMAGES.knotlessBraids}
                     alt="Beautiful knotless braids model at Bukslay Beauty Studio in Tamale"
+                    width={getImageDimensions(DEFAULT_IMAGES.knotlessBraids).width}
+                    height={getImageDimensions(DEFAULT_IMAGES.knotlessBraids).height}
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
                     className="w-full h-[450px] sm:h-[500px] object-cover object-top"
                     referrerPolicy="no-referrer"
                   />
@@ -267,6 +273,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <img
                       src={cat.image}
                       alt={cat.name}
+                      width={getImageDimensions(cat.image).width}
+                      height={getImageDimensions(cat.image).height}
+                      loading="lazy"
+                      decoding="async"
                       className={`editorial-img w-full h-full object-cover ${cat.imagePosition}`}
                       referrerPolicy="no-referrer"
                     />
@@ -326,6 +336,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <img
                       src={item.image}
                       alt={item.title}
+                      width={getImageDimensions(item.image).width}
+                      height={getImageDimensions(item.image).height}
+                      loading="lazy"
+                      decoding="async"
                       className={`editorial-img w-full h-full object-cover ${item.imagePosition}`}
                       referrerPolicy="no-referrer"
                     />

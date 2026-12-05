@@ -1,6 +1,6 @@
 import React from 'react';
 import { Heart, ShieldCheck, Compass, MessageSquare } from 'lucide-react';
-import { SalonInfo, DEFAULT_IMAGES, buildHomepageBookNowUrl } from '../data/salonData';
+import { SalonInfo, DEFAULT_IMAGES, getImageDimensions, buildHomepageBookNowUrl } from '../data/salonData';
 import {
   HeroReveal,
   RevealSection,
@@ -26,14 +26,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ salonInfo }) => {
       name: 'Fatima Zohra',
       role: 'Head Makeup Artist',
       specialty: 'Soft Glam & Northern Bridal Beauty',
-      image: '/images/specialist_fatima_makeup_1794928769823.jpg',
+      image: '/images/specialist_fatima_makeup_1794928769823.webp',
       imagePosition: 'object-top',
     },
     {
       name: 'Sandra Mensah',
       role: 'Senior Nail Artist & Spa Lead',
       specialty: 'Russian Manicure & Acrylic Art',
-      image: '/images/specialist_sandra_nails_1794928770658.jpg',
+      image: '/images/specialist_sandra_nails_1794928770658.webp',
       imagePosition: 'object-top',
     },
   ];
@@ -93,6 +93,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ salonInfo }) => {
                 <img
                   src={DEFAULT_IMAGES.hero}
                   alt="Bukslay Beauty Studio interior in Tamale"
+                  width={getImageDimensions(DEFAULT_IMAGES.hero).width}
+                  height={getImageDimensions(DEFAULT_IMAGES.hero).height}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-[400px] object-cover"
                   referrerPolicy="no-referrer"
                 />
@@ -174,6 +178,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ salonInfo }) => {
                     <img
                       src={member.image}
                       alt={`${member.name} — ${member.role}`}
+                      width={getImageDimensions(member.image).width}
+                      height={getImageDimensions(member.image).height}
                       loading="lazy"
                       decoding="async"
                       onError={(e) => {

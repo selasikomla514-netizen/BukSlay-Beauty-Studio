@@ -23,7 +23,8 @@ import {
   GalleryItem, 
   TestimonialItem, 
   SalonInfo, 
-  DEFAULT_IMAGES
+  DEFAULT_IMAGES,
+  getImageDimensions
 } from '../data/salonData';
 
 interface AdminDashboardProps {
@@ -517,6 +518,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <img
                       src={s.image}
                       alt={s.name}
+                      width={48}
+                      height={48}
+                      loading="lazy"
+                      decoding="async"
                       className="w-12 h-12 rounded-lg object-cover bg-[#FAF3EE]"
                       referrerPolicy="no-referrer"
                     />
@@ -620,7 +625,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <input
                   type="text"
                   required
-                  placeholder="e.g. /images/filename.jpg or web URL"
+                  placeholder="e.g. /images/filename.webp or web URL"
                   value={newGalleryImage}
                   onChange={(e) => setNewGalleryImage(e.target.value)}
                   className="w-full px-3 py-2 bg-[#FAF3EE] border border-[#EEEEEE] rounded-lg text-xs"
@@ -644,7 +649,16 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             {galleryItems.map((item) => (
               <div key={item.id} className="bg-white rounded-xl border border-[#EEEEEE] p-2 space-y-2 relative group">
                 <div className="h-44 rounded-lg overflow-hidden bg-[#FAF3EE]">
-                  <img src={item.image} alt={item.title} className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    width={getImageDimensions(item.image).width}
+                    height={getImageDimensions(item.image).height}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover"
+                    referrerPolicy="no-referrer"
+                  />
                 </div>
                 <div className="flex items-center justify-between px-1">
                   <div>
