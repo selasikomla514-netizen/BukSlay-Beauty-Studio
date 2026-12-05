@@ -67,28 +67,28 @@ export interface SalonInfo {
 }
 
 export const DEFAULT_IMAGES = {
-  hero: '/src/assets/images/hero_beauty_studio_1794392631248.jpg',
-  braids: '/src/assets/images/service_hair_braids_1794392630644.jpg',
-  knotlessBraids: '/src/assets/images/knotless_braids_1794874859218.jpg',
-  boxBraids: '/src/assets/images/regenerated_image_1794934018712.png',
-  spiralBraids: '/src/assets/images/spiral_braids_1794874860880.jpg',
-  stitchPonytail: '/src/assets/images/stitch_ponytail_1794874860351.jpg',
-  stitchBraids: '/src/assets/images/stitch_braids_cornrows_1794904708082.jpg',
-  cornrowsDesign: '/src/assets/images/regenerated_image_1794934021237.png',
-  bohoCurls: '/src/assets/images/gallery_boho_curls_1794396302786.jpg',
-  wigInstall: '/src/assets/images/regenerated_image_1794958268466.png',
-  frontalWig: '/src/assets/images/regenerated_image_1794901103707.webp',
-  customWig: '/src/assets/images/regenerated_image_1794958267209.jpg',
-  makeup: '/src/assets/images/service_makeup_glam_1794392632518.jpg',
-  fullGlam: '/src/assets/images/full_glam_makeup_1794874863544.jpg',
-  bridalMakeup: '/src/assets/images/bridal_makeup_1794874864572.jpg',
-  photoshootGlam: '/src/assets/images/photoshoot_glam_1794874865680.jpg',
-  freshFace: '/src/assets/images/fresh_face_makeup_1794874865392.jpg',
-  nails: '/src/assets/images/regenerated_image_1794934009780.png',
-  acrylicNails: '/src/assets/images/regenerated_image_1794934009780.png',
-  manicure: '/src/assets/images/spa_manicure_1794874862964.jpg',
-  pedicure: '/src/assets/images/eucalyptus_pedicure_1794874862979.jpg',
-  salon: '/src/assets/images/hero_beauty_studio_1794392631248.jpg',
+  hero: '/images/hero_beauty_studio_1794392631248.jpg',
+  braids: '/images/service_hair_braids_1794392630644.jpg',
+  knotlessBraids: '/images/knotless_braids_1794874859218.jpg',
+  boxBraids: '/images/regenerated_image_1794934018712.png',
+  spiralBraids: '/images/spiral_braids_1794874860880.jpg',
+  stitchPonytail: '/images/stitch_ponytail_1794874860351.jpg',
+  stitchBraids: '/images/stitch_braids_cornrows_1794904708082.jpg',
+  cornrowsDesign: '/images/regenerated_image_1794934021237.png',
+  bohoCurls: '/images/gallery_boho_curls_1794396302786.jpg',
+  wigInstall: '/images/regenerated_image_1794958268466.png',
+  frontalWig: '/images/regenerated_image_1794901103707.webp',
+  customWig: '/images/regenerated_image_1794958267209.jpg',
+  makeup: '/images/service_makeup_glam_1794392632518.jpg',
+  fullGlam: '/images/full_glam_makeup_1794874863544.jpg',
+  bridalMakeup: '/images/bridal_makeup_1794874864572.jpg',
+  photoshootGlam: '/images/photoshoot_glam_1794874865680.jpg',
+  freshFace: '/images/fresh_face_makeup_1794874865392.jpg',
+  nails: '/images/regenerated_image_1794934009780.png',
+  acrylicNails: '/images/regenerated_image_1794934009780.png',
+  manicure: '/images/spa_manicure_1794874862964.jpg',
+  pedicure: '/images/eucalyptus_pedicure_1794874862979.jpg',
+  salon: '/images/hero_beauty_studio_1794392631248.jpg',
 };
 
 export const DEFAULT_SALON_INFO: SalonInfo = {
@@ -131,7 +131,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 280,
     startingPrice: true,
     description: 'Painless, tension-free knotless braids with neat square or triangular partings and lightweight finish.',
-    image: '/src/assets/images/knotless_braids_1794874859218.jpg',
+    image: '/images/knotless_braids_1794874859218.jpg',
     imagePosition: 'object-top',
     featured: true,
     enabled: true,
@@ -144,7 +144,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 350,
     startingPrice: true,
     description: 'Bohemian knotless or box braids with soft human hair curly tendrils cascading throughout.',
-    image: '/src/assets/images/gallery_boho_curls_1794396302786.jpg',
+    image: '/images/gallery_boho_curls_1794396302786.jpg',
     imagePosition: 'object-top',
     featured: true,
     enabled: true,
@@ -157,7 +157,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 220,
     startingPrice: true,
     description: 'Crisp geometric stitch cornrows sculpted with surgical precision and clean scalp lines.',
-    image: '/src/assets/images/stitch_braids_cornrows_1794904708082.jpg',
+    image: '/images/stitch_braids_cornrows_1794904708082.jpg',
     imagePosition: 'object-[50%_20%]',
     featured: true,
     enabled: true,
@@ -170,7 +170,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 250,
     startingPrice: true,
     description: 'Classic durable box braids tailored to your desired size, length, and color choice.',
-    image: '/src/assets/images/regenerated_image_1794934018712.png',
+    image: '/images/regenerated_image_1794934018712.png',
     imagePosition: 'object-[50%_20%]',
     featured: false,
     enabled: true,
@@ -183,7 +183,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 180,
     startingPrice: true,
     description: 'All-back or creative curved tribal cornrows adorned with optional beads or cuffs.',
-    image: '/src/assets/images/regenerated_image_1794934021237.png',
+    image: '/images/regenerated_image_1794934021237.png',
     imagePosition: 'object-[50%_20%]',
     featured: false,
     enabled: true,
@@ -196,7 +196,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 300,
     startingPrice: true,
     description: 'Chic spiral curled ends with silky lightweight texture that turns heads.',
-    image: '/src/assets/images/spiral_braids_1794874860880.jpg',
+    image: '/images/spiral_braids_1794874860880.jpg',
     imagePosition: 'object-top',
     featured: false,
     enabled: true,
@@ -209,7 +209,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 240,
     startingPrice: true,
     description: 'High or low sleek stitch braid ponytail with sleek edges and voluminous tail.',
-    image: '/src/assets/images/stitch_ponytail_1794874860351.jpg',
+    image: '/images/stitch_ponytail_1794874860351.jpg',
     imagePosition: 'object-top',
     featured: false,
     enabled: true,
@@ -227,7 +227,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     workmanshipPriceGHC: 180,
     fullPackagePriceGHC: 650,
     description: 'Custom hairline customization, bleached knots, tinted HD lace melt, and thermal styling.',
-    image: '/src/assets/images/regenerated_image_1794901103707.webp',
+    image: '/images/regenerated_image_1794901103707.webp',
     imagePosition: 'object-[50%_18%]',
     featured: true,
     enabled: true,
@@ -243,7 +243,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     workmanshipPriceGHC: 250,
     fullPackagePriceGHC: 850,
     description: '100% raw human hair custom-made wigs tailored to head measurements with long-lasting caps.',
-    image: '/src/assets/images/regenerated_image_1794958267209.jpg',
+    image: '/images/regenerated_image_1794958267209.jpg',
     imagePosition: 'object-[50%_22%]',
     featured: true,
     enabled: true,
@@ -256,7 +256,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 120,
     startingPrice: false,
     description: 'Clarifying wash, intensive silicone conditioning bath, silk press, and tip trimming for old wigs.',
-    image: '/src/assets/images/regenerated_image_1794958268466.png',
+    image: '/images/regenerated_image_1794958268466.png',
     imagePosition: 'object-top',
     featured: false,
     enabled: true,
@@ -271,7 +271,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 90,
     startingPrice: false,
     description: 'Nail shaping, gentle cuticle care, hand scrub, hydration massage, and regular or gel polish.',
-    image: '/src/assets/images/spa_manicure_1794874862964.jpg',
+    image: '/images/spa_manicure_1794874862964.jpg',
     imagePosition: 'object-center',
     featured: false,
     enabled: true,
@@ -284,7 +284,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 140,
     startingPrice: false,
     description: 'Whirlpool foot soak, Dead Sea salt scrub, intensive heel callous buffing, massage, and gel polish.',
-    image: '/src/assets/images/eucalyptus_pedicure_1794874862979.jpg',
+    image: '/images/eucalyptus_pedicure_1794874862979.jpg',
     imagePosition: 'object-center',
     featured: true,
     enabled: true,
@@ -297,7 +297,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 180,
     startingPrice: true,
     description: 'Sculpted acrylic tips with high-density polymer in almond, coffin, or square shape.',
-    image: '/src/assets/images/regenerated_image_1794934009780.png',
+    image: '/images/regenerated_image_1794934009780.png',
     imagePosition: 'object-[50%_38%]',
     featured: true,
     enabled: true,
@@ -312,7 +312,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 250,
     startingPrice: false,
     description: 'Radiant skin-like finish, neutral eyeshadow, sculpted brows, fluttery lashes, and nude glossy lip.',
-    image: '/src/assets/images/service_makeup_glam_1794392632518.jpg',
+    image: '/images/service_makeup_glam_1794392632518.jpg',
     imagePosition: 'object-[50%_22%]',
     featured: true,
     enabled: true,
@@ -325,7 +325,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 320,
     startingPrice: false,
     description: 'High-drama evening glamour with bold liner, glitter cut crease, contouring, and 3D mink lashes.',
-    image: '/src/assets/images/full_glam_makeup_1794874863544.jpg',
+    image: '/images/full_glam_makeup_1794874863544.jpg',
     imagePosition: 'object-top',
     featured: false,
     enabled: true,
@@ -338,7 +338,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 550,
     startingPrice: true,
     description: 'Sweat-proof, 24-hour durable bridal glamour tailored for Northern Ghanaian ceremonies and photos.',
-    image: '/src/assets/images/bridal_makeup_1794874864572.jpg',
+    image: '/images/bridal_makeup_1794874864572.jpg',
     imagePosition: 'object-top',
     featured: true,
     enabled: true,
@@ -351,7 +351,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 280,
     startingPrice: false,
     description: 'High-definition 4K camera-ready makeup designed to photograph flawlessly under studio strobes.',
-    image: '/src/assets/images/photoshoot_glam_1794874865680.jpg',
+    image: '/images/photoshoot_glam_1794874865680.jpg',
     imagePosition: 'object-top',
     featured: false,
     enabled: true,
@@ -364,7 +364,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     priceGHC: 180,
     startingPrice: false,
     description: 'Minimalist clean-girl aesthetic with light tinted base, groomed brows, mascara, and lip tint.',
-    image: '/src/assets/images/fresh_face_makeup_1794874865392.jpg',
+    image: '/images/fresh_face_makeup_1794874865392.jpg',
     imagePosition: 'object-top',
     featured: false,
     enabled: true,
@@ -538,19 +538,27 @@ const SERVICE_POSITION_BY_ID: Record<string, string> = Object.fromEntries(
 );
 
 const LEGACY_SHARED_OR_MISMATCHED_IMAGES = new Set<string>([
-  '/src/assets/images/service_hair_braids_1794392630644.jpg',
-  '/src/assets/images/gallery_stitch_braids_1794396302370.jpg',
-  '/src/assets/images/gallery_boho_curls_1794396302786.jpg',
-  '/src/assets/images/gallery_wig_install_1794396301002.jpg',
-  '/src/assets/images/service_makeup_glam_1794392632518.jpg',
-  '/src/assets/images/service_spa_nails_1794392632041.jpg',
-  '/src/assets/images/hero_beauty_studio_1794392631248.jpg',
-  '/src/assets/images/box_braids_1794874859955.jpg',
-  '/src/assets/images/cornrows_design_braids_1794904708638.jpg',
-  '/src/assets/images/human_hair_wig_1794874861408.jpg',
-  '/src/assets/images/acrylic_nails_fullset_1794904708247.jpg',
-  '/src/assets/images/regenerated_image_1794934014684.png',
+  '/images/service_hair_braids_1794392630644.jpg',
+  '/images/gallery_stitch_braids_1794396302370.jpg',
+  '/images/gallery_boho_curls_1794396302786.jpg',
+  '/images/gallery_wig_install_1794396301002.jpg',
+  '/images/service_makeup_glam_1794392632518.jpg',
+  '/images/service_spa_nails_1794392632041.jpg',
+  '/images/hero_beauty_studio_1794392631248.jpg',
+  '/images/box_braids_1794874859955.jpg',
+  '/images/cornrows_design_braids_1794904708638.jpg',
+  '/images/human_hair_wig_1794874861408.jpg',
+  '/images/acrylic_nails_fullset_1794904708247.jpg',
+  '/images/regenerated_image_1794934014684.png',
 ]);
+
+function normalizeImagePath(imagePath?: string): string {
+  if (!imagePath) return '';
+  if (imagePath.startsWith('/src/assets/images/')) {
+    return imagePath.replace('/src/assets/images/', '/images/');
+  }
+  return imagePath;
+}
 
 // LocalStorage helpers for dynamic admin updates
 export function loadServices(): ServiceItem[] {
@@ -562,18 +570,19 @@ export function loadServices(): ServiceItem[] {
       return parsed
         .filter((item) => !REMOVED_SERVICE_IDS.has(item.id) && item.category !== 'haircare')
         .map((item) => {
+          const normalizedImage = normalizeImagePath(item.image);
           const uniqueDefault = SERVICE_IMAGE_BY_ID[item.id];
           const defaultPos = SERVICE_POSITION_BY_ID[item.id];
           const isStaleOrMismatched =
             Boolean(uniqueDefault) &&
-            (LEGACY_SHARED_OR_MISMATCHED_IMAGES.has(item.image) && item.image !== uniqueDefault);
+            (LEGACY_SHARED_OR_MISMATCHED_IMAGES.has(normalizedImage) && normalizedImage !== uniqueDefault);
           const isDuplicateImage =
-            Boolean(uniqueDefault) && !item.image.startsWith('data:') && seenImages.has(item.image);
+            Boolean(uniqueDefault) && !normalizedImage.startsWith('data:') && seenImages.has(normalizedImage);
 
-          const shouldResetImage = isStaleOrMismatched || isDuplicateImage || !item.image;
+          const shouldResetImage = isStaleOrMismatched || isDuplicateImage || !normalizedImage;
           const resolvedImage = shouldResetImage
-            ? uniqueDefault || item.image
-            : item.image;
+            ? uniqueDefault || normalizedImage
+            : normalizedImage;
 
           seenImages.add(resolvedImage);
 
@@ -606,11 +615,12 @@ export function loadGallery(): GalleryItem[] {
     if (raw) {
       const parsed: GalleryItem[] = JSON.parse(raw);
       return parsed.map((item) => {
+        const normalizedImage = normalizeImagePath(item.image);
         const updatedImage = GALLERY_IMAGE_BY_ID[item.id];
-        if (updatedImage && LEGACY_SHARED_OR_MISMATCHED_IMAGES.has(item.image) && item.image !== updatedImage) {
+        if (updatedImage && LEGACY_SHARED_OR_MISMATCHED_IMAGES.has(normalizedImage) && normalizedImage !== updatedImage) {
           return { ...item, image: updatedImage };
         }
-        return item;
+        return { ...item, image: normalizedImage };
       });
     }
   } catch (e) {

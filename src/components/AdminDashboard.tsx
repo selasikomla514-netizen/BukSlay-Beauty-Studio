@@ -620,7 +620,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <input
                   type="text"
                   required
-                  placeholder="e.g. /src/assets/images/... or web URL"
+                  placeholder="e.g. /images/filename.jpg or web URL"
                   value={newGalleryImage}
                   onChange={(e) => setNewGalleryImage(e.target.value)}
                   className="w-full px-3 py-2 bg-[#FAF3EE] border border-[#EEEEEE] rounded-lg text-xs"
